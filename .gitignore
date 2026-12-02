@@ -19,3 +19,6 @@ __pycache__/
 # Emulator builds placed locally (keep only the README)
 /emulators/*
 !/emulators/README.md
+
+# Brand and marketing files (local only)
+/S-Dock Brand Branding and Assets/
