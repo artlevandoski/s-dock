@@ -19,6 +19,7 @@ Built with C# / .NET 10 and [Avalonia](https://avaloniaui.net/). Stable, with au
 - [Controller and keyboard](#controller-and-keyboard)
 - [Portable folder](#portable-folder)
 - [For developers](#for-developers)
+- [License](#license)
 
 ## Features
 
@@ -371,3 +372,11 @@ throwaway library.
 The tests never touch real games, a real emulator or real online services. See
 [docs/TESTING.md](docs/TESTING.md) for what they cover, the manual checklist with a real
 emulator, and performance measurements.
+
+## License
+
+S-Dock is free and open source under the [MIT License](LICENSE.txt). The components it ships with have
+their own licenses, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+The license covers the code. The S-Dock name and logo are not included: if you release your own
+version, please give it a different name and logo.
